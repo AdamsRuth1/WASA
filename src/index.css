@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: radial-gradient(circle at 50% 0%, #0d4a38 0%, #062b22 55%, #031611 100%);
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-ceremonial {
+  font-family: var(--font-serif);
+}
+
+/* Gold metallic gradient & shimmer */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #b8860b 0%, #f5d061 45%, #d4af37 70%, #996515 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f9e28c 0%, #d4af37 55%, #f5d061 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-signals-purple {
+  background: linear-gradient(135deg, #3b1357 0%, #5c2483 50%, #2d0d42 100%);
+}
+
+.bg-emerald-ceremonial {
+  background: linear-gradient(180deg, #062b22 0%, #0a3d2e 45%, #05221a 100%);
+}
+
+/* Parchment card for Appreciation */
+.bg-parchment {
+  background: radial-gradient(circle at 50% 30%, #fffdf7 0%, #f7f0e2 65%, #ede1c9 100%);
+}
+
+/* Shimmer sweep animation */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 3.2s infinite ease-in-out;
+}
+
+/* Hide scrollbars cleanly while preserving scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Safe area bottom padding for notched phones */
+.pb-safe {
+  padding-bottom: max(0.65rem, env(safe-area-inset-bottom));
+}
