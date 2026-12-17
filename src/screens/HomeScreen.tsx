@@ -59,13 +59,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ event, onNavigate }) => 
     icon: React.FC<{ className?: string }>;
     target: HomeNavTarget;
   }[] = [
-    { label: 'Programme of Events', icon: CalendarDays, target: 'programme' },
-    { label: 'Distinguished Guests', icon: Users, target: 'guests' },
-    { label: 'Event Gallery', icon: Images, target: 'gallery' },
-    { label: 'Venue & Protocol', icon: MapPin, target: 'programme' },
-    { label: 'Highlights', icon: Trophy, target: 'gallery' },
-    { label: 'Appreciation', icon: HeartHandshake, target: 'appreciation' },
-  ];
+      { label: 'Programme of Events', icon: CalendarDays, target: 'programme' },
+      { label: 'Distinguished Guests', icon: Users, target: 'guests' },
+      { label: 'Event Gallery', icon: Images, target: 'gallery' },
+      { label: 'Venue & Protocol', icon: MapPin, target: 'programme' },
+      { label: 'Highlights', icon: Trophy, target: 'gallery' },
+      { label: 'Appreciation', icon: HeartHandshake, target: 'appreciation' },
+    ];
 
   return (
     <motion.div

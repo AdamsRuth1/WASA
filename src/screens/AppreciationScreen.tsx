@@ -126,7 +126,7 @@ export const AppreciationScreen: React.FC<AppreciationScreenProps> = ({ event })
             </p>
             <div className="flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#062B22]/10 border border-[#B8860B]/40 text-[11px] font-bold text-[#062B22]">
               <Award className="w-3.5 h-3.5 text-[#B8860B]" />
-              <span>Maj Gen MT Abdullahi • Commander Corps of Signals</span>
+              <span>MAJ GEN MT ABDULLAHI • Commander Corps of Signals</span>
             </div>
           </motion.div>
         </div>

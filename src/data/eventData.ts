@@ -201,8 +201,8 @@ export const WASA_2026_EVENT: EventConfig = {
   guests: [
     {
       id: 'host',
-      name: 'Maj Gen MT Abdullahi',
-      role: 'CMH GSS FSM psc(+) fdc(+) MPhil MNIM',
+      name: 'MAJ GEN MT ABDULLAHI',
+      role: 'CMH GSS FCM psc(+) fdc(+) MPhil MNIM',
       title: 'Commander Corps of Signals (Host)',
       isHost: true,
       unit: 'Headquarters Nigerian Army Signals',
