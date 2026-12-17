@@ -166,7 +166,7 @@ export const ProgrammeScreen: React.FC<ProgrammeScreenProps> = ({ event }) => {
               {
                 icon: Car,
                 title: 'Parking & Parade Ground Access',
-                text: 'VIP Parking is designated at Gate 1 (Commandant’s Wing). General Guest Parking is at Signals Barracks Sports Complex.',
+                text: 'VIP Parking is designated at SOC MT Yard. General Guest Parking is at SOC football field.',
               },
               {
                 icon: Info,
@@ -176,7 +176,7 @@ export const ProgrammeScreen: React.FC<ProgrammeScreenProps> = ({ event }) => {
               {
                 icon: Phone,
                 title: 'Protocol & Medical Desk',
-                text: 'Signals Protocol Desk & Medical Aid Post are stationed beside Stand A throughout the event.',
+                text: 'Signals Protocol Desk & Medical Aid Post are stationed behind SOC tent.',
               },
             ].map((card, i) => (
               <motion.div

@@ -138,7 +138,7 @@ export const WASA_2026_EVENT: EventConfig = {
         'j. Dance Troupe 5',
         'k. Presentation from NASS Children',
         'l. Game 3',
-        'n. Tug of War 2 (NAS Male Sldrs vs FRSC)',
+        'm. Tug of War (NAS Male Sldrs vs FRSC)',
       ],
     },
     {
@@ -186,7 +186,7 @@ export const WASA_2026_EVENT: EventConfig = {
     {
       id: 's17',
       time: '1800',
-      title: 'Burn Fire',
+      title: 'BonFire',
       status: 'upcoming',
       location: 'SGOH',
     },
@@ -304,7 +304,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'g9',
     category: 'Activities',
     type: 'photo',
-    title: 'Ceremonial Burn Fire',
+    title: 'Ceremonial BonFire',
     caption: 'Traditional WASA bonfire symbolizing unity and renewal.',
     imageUrl: '/images/gallery/gallery-9.jpg',
   },
