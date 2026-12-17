@@ -50,10 +50,10 @@ export const WASA_2026_EVENT: EventConfig = {
   badge: 'WASA 2026',
   title: 'Programme of Events for the',
   subtitle: 'West African Social Activities (WASA)',
-  dateLabel: 'Monday, 21 December 2026',
+  dateLabel: 'Sunday, 20 December 2026',
   timeLabel: '1400 Hours (2:00 pm)',
   venue: 'Signals Barracks Parade Ground, Mile 2 - Lagos',
-  targetIsoDate: '2026-12-21T14:00:00+01:00',
+  targetIsoDate: '2026-12-20T14:00:00+01:00',
   schedule: [
     {
       id: 's1',
@@ -138,7 +138,6 @@ export const WASA_2026_EVENT: EventConfig = {
         'j. Dance Troupe 5',
         'k. Presentation from NASS Children',
         'l. Game 3',
-        'm. Tug of War 1 (Magajiya vs Female Soldier)',
         'n. Tug of War 2 (NAS Male Sldrs vs FRSC)',
       ],
     },
@@ -203,8 +202,8 @@ export const WASA_2026_EVENT: EventConfig = {
     {
       id: 'host',
       name: 'Maj Gen MT Abdullahi',
-      role: 'Commander Corps of Signals',
-      title: 'Host',
+      role: 'CMH GSS FSM psc(+) fdc(+) MPhil MNIM',
+      title: 'Commander Corps of Signals (Host)',
       isHost: true,
       unit: 'Headquarters Nigerian Army Signals',
       citation:
@@ -212,21 +211,21 @@ export const WASA_2026_EVENT: EventConfig = {
     },
     {
       id: 'sgoh',
-      name: 'Special Guest of Honour',
-      role: 'Chief of Army Staff Representative',
+      name: 'MAJ GEN AU DANBATTA (rtd)',
+      role: 'Special Guest of Honour',
       title: 'Special Guest of Honour',
-      unit: 'Army Headquarters, Abuja',
+      unit: 'Nigerian Army Signals',
       citation:
-        'Representing the Chief of Army Staff at the 2026 West African Social Activities (WASA) to celebrate esprit de corps and family unity.',
+        'Distinguished retired senior officer gracing the 2026 West African Social Activities (WASA) as Special Guest of Honour.',
     },
     {
       id: 'goh',
-      name: 'Guest of Honour',
-      role: 'General Officer Commanding 81 Div',
-      title: 'Guest of Honour',
+      name: 'Special Guest',
+      role: 'Distinguished Invited Guest',
+      title: 'Special Guest',
       unit: '81 Division Nigerian Army, Lagos',
       citation:
-        'Distinguished senior officer joining the Signals Corps to commemorate a successful training year and cultural heritage.',
+        'Distinguished guest joining the Signals Corps to commemorate a successful training year and cultural heritage.',
     },
   ],
   appreciation: {

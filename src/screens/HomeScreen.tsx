@@ -120,7 +120,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({ event, onNavigate }) => 
         </motion.div>
 
         <p className="text-[11px] sm:text-xs text-emerald-100/85 font-medium pt-0.5">
-          {event.subtitle} • 21 Dec 2026
+          {event.subtitle} • 20 Dec 2026
         </p>
       </div>
 

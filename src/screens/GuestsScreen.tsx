@@ -84,9 +84,9 @@ export const GuestsScreen: React.FC<GuestsScreenProps> = ({ event }) => {
             </div>
             <div>
               <h3 className="text-xs sm:text-sm font-extrabold text-[#062B22] leading-snug">
-                {guest.title}
+                {guest.name}
               </h3>
-              <p className="text-[10px] text-stone-500 mt-1 line-clamp-2">{guest.role}</p>
+              <p className="text-[10px] font-semibold text-[#4A1C6B] mt-0.5">{guest.title}</p>
             </div>
           </motion.button>
         ))}
